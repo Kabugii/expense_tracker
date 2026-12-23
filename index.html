@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ <h1>My Expense Tracker</h1>
+ 
+ <!-- Your money summary -->
+<input id="monthInput" type="month">
+ <div class="cards">
+    <h2>Balance: Ksh <span id="balance">0</span></h2>
+    <p>Income: Ksh <span id="income">0</span></p>
+    <p>Spent: Ksh <span id="spent">0</span></p>
+    <input id="budgetInput" type="number" placeholder="Set your Budget">
+    <p id="budgetText"></p>
+    <div class="track"><div id="budgetBar"></div></div>
+</div>
+
+<!-- Form to add money in or out -->
+ <form id="entryForm">
+    <input id="nameInput" type="text" placeholder="What was it" required>
+    <input id="amountInput" type="number" min="1" placeholder="Amount" required>
+    <select id="typeInput">
+        <option value="expense">Expense</option>
+        <option value="income">Income</option>
+    </select>
+    <select id="categoryInput">
+        <option value="food">Food</option>
+        <option value="transport">Transport</option>
+        <option value="entertainment">Entertainment</option>
+        <option value="utilities">Utilities</option>
+        <option value="other">Other</option>
+    </select>
+    <button type="submit">Add</button>
+ </form>
+
+ <!-- Your records appear here -->
+<h3>Spending by category</h3>
+<p id="totals"></p>
+ <ul id="entryList"></ul>
+
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,96 @@
+body {
+    font-family: Verdana, sans-serif;
+    background-color: #f4f1fb;
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 24px;
+}
+
+hl {
+    color: purple;
+}
+
+h2 {
+    background: white;
+    padding: 16px;
+    border-radius: 15px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+input, select, button {
+    padding: 10px;
+    font-size: 1rem;
+}
+
+button {
+    background: purple;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    padding: 10px;
+    margin-bottom: 8px;
+    border-radius: 6px;
+}
+
+.income {
+    border-left: 6px solid green;
+}
+
+.expense {
+    border-left: 6px solid crimson;
+}
+#income {
+    color: rgb(3, 207, 3);
+}
+#spent {
+    color: crimson;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+
+.cards h2 {
+    grid-column: span 2;
+    margin: 0;
+}
+
+.cards p{
+    background: white;
+    padding: 16px;
+    border-radius: 15px;
+    margin: 0;
+}
+
+.track {
+    background: #ddd;
+    border-radius: 6px;
+    margin-bottom: 12px;
+    overflow: hidden;
+}
+
+#budgetBar {
+    height: 14px;
+    width: 0;
+}
