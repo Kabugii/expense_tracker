@@ -110,3 +110,13 @@ budgetInput.addEventListener('input', function() {
     localStorage.setItem('budget', budgetInput.value);
 });
 show();
+
+const themeButton = document.getElementById('themeButton');
+themeButton.addEventListener('click', function() {
+    document.body.classList.toggle('dark');
+    if (document.body.classList.contains('dark')) {
+        themeButton.textContent = '☀️ Light mode';
+    } else {
+        themeButton.textContent = '🌙 Dark mode';
+    }
+});

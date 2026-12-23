@@ -94,3 +94,46 @@ li {
     height: 14px;
     width: 0;
 }
+
+body {
+    background: linear-gradient(160deg, #ede9fe, #ecfeff);
+}
+
+h1 {
+    text-align: center;
+    color: #5b21b6;
+}
+
+.cards h2 { 
+    background: linear-gradient(135deg, #ddd6fe, #bae6fd);
+    text-align: center;
+}
+
+.cardsh2, .cards p, li {
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+input, select {
+    border: 1px solid #c4b5fd;
+    border-radius: 10px;
+}
+
+button:hover {
+    background: #7c3aed;
+    transform: translateY(-2px);
+}
+
+body.dark {
+    background: #111827;
+    color: #f9fafb;
+}
+
+body.dark h1 {
+    color: #c4b5fd;
+}
+
+body.dark .cards h2,
+body.dark .cards p, 
+body.dark li {
+    background: #1f2937;
+}
